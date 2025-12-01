@@ -1,0 +1,17 @@
+E:\C#\QuanLyBenhNhan\bin\Debug\QuanLyBenhNhan.exe.config
+E:\C#\QuanLyBenhNhan\bin\Debug\QuanLyBenhNhan.exe
+E:\C#\QuanLyBenhNhan\bin\Debug\QuanLyBenhNhan.pdb
+E:\C#\QuanLyBenhNhan\obj\Debug\QuanLyBenhNhan.csproj.AssemblyReference.cache
+E:\C#\QuanLyBenhNhan\obj\Debug\QuanLyBenhNhan.fMain.resources
+E:\C#\QuanLyBenhNhan\obj\Debug\QuanLyBenhNhan.Form1.resources
+E:\C#\QuanLyBenhNhan\obj\Debug\QuanLyBenhNhan.Properties.Resources.resources
+E:\C#\QuanLyBenhNhan\obj\Debug\QuanLyBenhNhan.csproj.GenerateResource.cache
+E:\C#\QuanLyBenhNhan\obj\Debug\QuanLyBenhNhan.csproj.CoreCompileInputs.cache
+E:\C#\QuanLyBenhNhan\obj\Debug\QuanLyBenhNhan.exe
+E:\C#\QuanLyBenhNhan\obj\Debug\QuanLyBenhNhan.pdb
+E:\C#\QuanLyBenhNhan\obj\Debug\QuanLyBenhNhan.exe.config
+E:\C#\QuanLyBenhNhan\obj\Debug\QuanLyBenhNhan.fFormBenhNhan.resources
+E:\C#\QuanLyBenhNhan\obj\Debug\QuanLyBenhNhan.fFormBacSi.resources
+E:\C#\QuanLyBenhNhan\obj\Debug\QuanLyBenhNhan.fFormLichHen.resources
+E:\C#\QuanLyBenhNhan\obj\Debug\QuanLyBenhNhan.fFormHoSoBenhAn.resources
+E:\C#\QuanLyBenhNhan\obj\Debug\QuanLyBenhNhan.fFormTaiKhoan.resources
